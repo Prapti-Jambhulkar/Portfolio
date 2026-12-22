@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Prapti Jambhulkar — Personal Developer Portfolio showcasing frontend skills, featured projects, education, and GitHub profile."
+  />
+  <title>Prapti Jambhulkar | Personal Developer Portfolio</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Headings) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <!-- Personal Logo / Initials -->
+      <a href="#home" class="brand-logo" aria-label="Portfolio Home">
+        <span class="brand-monogram" aria-hidden="true">PJ</span>
+        <span class="brand-text">
+          <span class="brand-name">Prapti Jambhulkar</span>
+          <span class="brand-sub">Developer Portfolio</span>
+        </span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" data-section="home" aria-current="page">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+        <li><a href="#contact" class="nav-link nav-link-cta" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <!-- Subtle Floating Decorative Pastel Elements -->
+      <div class="hero-decor" aria-hidden="true">
+        <span class="decor-orb decor-orb--lavender"></span>
+        <span class="decor-orb decor-orb--pink"></span>
+        <span class="decor-ring decor-ring--one"></span>
+        <span class="decor-ring decor-ring--two"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Hero Text Column -->
+        <div class="hero-content reveal">
+          <div class="hero-pill">
+            <span class="hero-pill-dot" aria-hidden="true"></span>
+            <span>Personal Developer Portfolio</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="accent-underline">Prapti Jambhulkar</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Frontend Developer | Creative Thinker | Lifelong Learner
+          </p>
+
+          <p class="hero-description">
+            I enjoy building beautiful, responsive and user-friendly websites while
+            continuously learning and exploring new technologies.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero-socials" aria-label="Social Media Links">
+            <span class="socials-label">Find me on</span>
+            <div class="social-icon-group">
+              <a
+                href="https://github.com/Prapti-Jambhulkar"
+                class="social-icon-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+                title="GitHub — Prapti-Jambhulkar"
+              >
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Initials Avatar Column -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="avatar-showcase">
+            <!-- Outer soft dashed frame -->
+            <div class="avatar-orbit" aria-hidden="true"></div>
+
+            <!-- Initials-based Avatar Card -->
+            <div
+              class="avatar-frame"
+              role="img"
+              aria-label="Decorative monogram avatar with initials PJ"
+            >
+              <div class="avatar-inner">
+                <span class="avatar-initials">PJ</span>
+                <span class="avatar-caption">Student Developer</span>
+              </div>
+            </div>
+
+            <!-- Subtle floating decorative badges -->
+            <div class="floating-note floating-note--top" aria-hidden="true">
+              <span class="note-dot note-dot--lavender"></span>
+              <span>Clean UI &amp; Code</span>
+            </div>
+
+            <div class="floating-note floating-note--bottom" aria-hidden="true">
+              <span class="note-dot note-dot--pink"></span>
+              <span>HTML · CSS · JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Introduction</span>
+          <h2 id="about-heading" class="section-title">A Little About Me</h2>
+          <p class="section-lead">
+            A curious student developer focused on crafting thoughtful, accessible web
+            experiences with clean code and calm visual design.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Personal Narrative & Education -->
+          <div class="about-story card reveal">
+            <div class="about-prose">
+              <p>
+                Hello! I'm <strong>Prapti Jambhulkar</strong>, a student exploring the world of
+                frontend web development. What drew me to building for the web is the
+                balance between structured logic and expressive visual design—turning a
+                blank page into an interface that feels intuitive, welcoming, and smooth.
+              </p>
+              <p>
+                I love designing clean, aesthetically pleasing layouts where typography,
+                spacing, and subtle interactions work together quietly. Right now, I am
+                deepening my foundation in semantic HTML5, modern CSS layout systems, and
+                Vanilla JavaScript while practicing responsive design across everyday devices.
+              </p>
+              <p>
+                Every project I build is an opportunity to learn something new—from
+                improving accessibility and keyboard navigation to organizing cleaner, more
+                maintainable code.
+              </p>
+            </div>
+
+            <!-- Education Card -->
+            <div class="education-box">
+              <div class="education-badge">Education</div>
+              <h3 class="education-title">Bachelor of Technology (B.Tech) — Computer Science and Engineering (CSE)</h3>
+              <p class="education-meta">
+                Anjuman College of Engineering · Expected Graduation: 2027
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Three Highlight Cards -->
+          <div class="about-highlights">
+            <article class="highlight-card card reveal" data-delay="60">
+              <div class="highlight-icon highlight-icon--lavender" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M9.5 18h5M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5 1.1 1.3 1.3 2.1l.1.3h4.8l.1-.3c.2-.8.7-1.6 1.3-2.1A6 6 0 0 0 12 3z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <h3>Creative Problem Solving</h3>
+                <p>
+                  Breaking UI challenges into clear, manageable steps and finding simple,
+                  thoughtful solutions for users.
+                </p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal" data-delay="120">
+              <div class="highlight-icon highlight-icon--pink" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <h3>Continuous Learning</h3>
+                <p>
+                  Actively studying modern frontend fundamentals, accessibility standards,
+                  and cleaner JavaScript patterns through hands-on builds.
+                </p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal" data-delay="180">
+              <div class="highlight-icon highlight-icon--cream" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="4"
+                    width="18"
+                    height="12"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <path
+                    d="M8 20h8M12 16v4"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-body">
+                <h3>Responsive Web Design</h3>
+                <p>
+                  Building fluid layouts with CSS Grid and Flexbox so interfaces look
+                  balanced on phones, tablets, and desktops alike.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Toolkit</span>
+          <h2 id="skills-heading" class="section-title">My Skills</h2>
+          <p class="section-lead">
+            The foundational languages, layout techniques, and version-control tools I use
+            to design, build, and organize web projects.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category 1: Frontend Development -->
+          <div class="skill-category reveal">
+            <div class="category-header">
+              <span class="category-pill category-pill--lavender">01</span>
+              <h3 class="category-title">Frontend Development</h3>
+            </div>
+
+            <div class="skills-grid skills-grid--four">
+              <!-- HTML5 -->
+              <article class="skill-card card">
+                <div class="skill-icon skill-icon--peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M8.5 8h7l-.3 3.2H9l.3 3.3 2.7.8 2.7-.8.2-1.8"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <h4 class="skill-name">HTML5</h4>
+                <p class="skill-focus">
+                  Semantic structure, accessible landmarks, forms, and clean markup.
+                </p>
+              </article>
+
+              <!-- CSS3 -->
+              <article class="skill-card card">
+                <div class="skill-icon skill-icon--lavender" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="3"
+                      y="3"
+                      width="18"
+                      height="18"
+                      rx="3"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    />
+                    <path
+                      d="M8 9.5a3.5 3.5 0 0 1 6.5-1.8M8 14.5a3.5 3.5 0 0 0 6.5 1.8"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <h4 class="skill-name">CSS3</h4>
+                <p class="skill-focus">
+                  Custom properties, Flexbox, Grid, typography, and subtle transitions.
+                </p>
+              </article>
+
+              <!-- JavaScript -->
+              <article class="skill-card card">
+                <div class="skill-icon skill-icon--gold" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="3"
+                      y="3"
+                      width="18"
+                      height="18"
+                      rx="3"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    />
+                    <path
+                      d="M10 9v6a2 2 0 0 1-2 2 1.8 1.8 0 0 1-1.5-.8M14 14.8c.4.8 1.1 1.2 2 1.2 1.1 0 1.8-.6 1.8-1.5 0-.8-.5-1.2-1.6-1.6l-.6-.2c-1-.4-1.5-.8-1.5-1.6 0-.9.8-1.6 1.8-1.6.9 0 1.5.4 1.8 1"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <h4 class="skill-name">JavaScript</h4>
+                <p class="skill-focus">
+                  DOM manipulation, event handling, form validation, and UI logic.
+                </p>
+              </article>
+
+              <!-- Responsive Web Design -->
+              <article class="skill-card card">
+                <div class="skill-icon skill-icon--pink" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="2.5"
+                      y="5"
+                      width="13"
+                      height="11"
+                      rx="2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    />
+                    <rect
+                      x="15.5"
+                      y="8"
+                      width="6"
+                      height="11"
+                      rx="1.5"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    />
+                    <path
+                      d="M6.5 19h5"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <h4 class="skill-name">Responsive Web Design</h4>
+                <p class="skill-focus">
+                  Fluid grids, media queries, mobile navigation, and adaptable spacing.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 2: Tools & Technologies -->
+          <div class="skill-category reveal" data-delay="100">
+            <div class="category-header">
+              <span class="category-pill category-pill--pink">02</span>
+              <h3 class="category-title">Tools &amp; Technologies</h3>
+            </div>
+
+            <div class="skills-grid skills-grid--two">
+              <!-- Git -->
+              <article class="skill-card card skill-card--horizontal">
+                <div class="skill-icon skill-icon--lavender" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="6" cy="6" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <circle cx="18" cy="8" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <circle cx="6" cy="18" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <path
+                      d="M6 8.2v7.6M8.2 6.5c4.2 0 7.5.7 9.1 1.5"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-name">Git</h4>
+                  <p class="skill-focus">
+                    Tracking project changes, branching cleanly, and maintaining commit history.
+                  </p>
+                </div>
+              </article>
+
+              <!-- GitHub -->
+              <article class="skill-card card skill-card--horizontal">
+                <div class="skill-icon skill-icon--pink" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-name">GitHub</h4>
+                  <p class="skill-focus">
+                    Hosting repositories, organizing project READMEs, and sharing live work.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Works</span>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          <p class="section-lead">
+            A curated collection of frontend projects built with semantic HTML, modern
+            CSS, and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Calculator -->
+          <article class="project-card card reveal">
+            <div
+              class="project-preview project-preview--calculator"
+              role="img"
+              aria-label="Visual UI preview of the responsive scientific Calculator project"
+            >
+              <div class="preview-zoom-layer">
+                <div class="mock-calc">
+                  <div class="mock-calc-topbar">
+                    <span class="mock-dot"></span>
+                    <span class="mock-label">Scientific · Light</span>
+                  </div>
+                  <div class="mock-calc-screen">
+                    <span class="mock-calc-expr">sin(30) + 12.5</span>
+                    <span class="mock-calc-res">13.00</span>
+                  </div>
+                  <div class="mock-calc-keys" aria-hidden="true">
+                    <span class="key-fn">sin</span>
+                    <span class="key-fn">cos</span>
+                    <span class="key-fn">√</span>
+                    <span class="key-op">÷</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span class="key-op">×</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span class="key-eq">=</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Calculator</h3>
+              </div>
+
+              <p class="project-description">
+                A responsive calculator with arithmetic operations, scientific functions,
+                keyboard support, calculation history and theme switching.
+              </p>
+
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Prapti-Jambhulkar/CodeAlpha_Calculator"
+                  class="btn btn-outline btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a
+                  href="https://prapti-jambhulkar.github.io/CodeAlpha_Calculator/"
+                  class="btn btn-primary btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Live Demo</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M7 17L17 7M9 7h8v8"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: ÉLORA — A Visual Gallery -->
+          <article class="project-card card reveal" data-delay="90">
+            <div
+              class="project-preview project-preview--gallery"
+              role="img"
+              aria-label="Visual UI preview of ÉLORA — A Visual Gallery with masonry layout and category filters"
+            >
+              <div class="preview-zoom-layer">
+                <div class="mock-gallery">
+                  <div class="mock-gallery-header">
+                    <span class="mock-gallery-brand">ÉLORA</span>
+                    <div class="mock-gallery-pills" aria-hidden="true">
+                      <span class="is-active">All</span>
+                      <span>Nature</span>
+                      <span>Minimal</span>
+                    </div>
+                  </div>
+                  <div class="mock-masonry" aria-hidden="true">
+                    <div class="masonry-col">
+                      <span class="tile tile--tall tile--rose"></span>
+                      <span class="tile tile--short tile--cream"></span>
+                    </div>
+                    <div class="masonry-col">
+                      <span class="tile tile--short tile--lavender"></span>
+                      <span class="tile tile--tall tile--sage"></span>
+                    </div>
+                    <div class="masonry-col">
+                      <span class="tile tile--med tile--peach"></span>
+                      <span class="tile tile--med tile--plum"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">ÉLORA — A Visual Gallery</h3>
+              </div>
+
+              <p class="project-description">
+                A premium aesthetic photography gallery featuring category filters,
+                responsive masonry layout and an interactive lightbox.
+              </p>
+
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Prapti-Jambhulkar/_Image_Gallery"
+                  class="btn btn-outline btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a
+                  href="https://prapti-jambhulkar.github.io/_Image_Gallery/"
+                  class="btn btn-primary btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Live Demo</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M7 17L17 7M9 7h8v8"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Portfolio Website -->
+          <article class="project-card card reveal" data-delay="180">
+            <div
+              class="project-preview project-preview--portfolio"
+              role="img"
+              aria-label="Visual UI preview of the Personal Portfolio Website"
+            >
+              <div class="preview-zoom-layer">
+                <div class="mock-browser">
+                  <div class="mock-browser-bar" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                    <div class="mock-url-bar">portfolio.local</div>
+                  </div>
+                  <div class="mock-portfolio-body" aria-hidden="true">
+                    <div class="mock-hero-band">
+                      <div class="mock-avatar-circle">PJ</div>
+                      <div class="mock-lines">
+                        <span class="line line--lg"></span>
+                        <span class="line line--sm"></span>
+                      </div>
+                    </div>
+                    <div class="mock-card-row">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Portfolio Website</h3>
+                <span class="project-badge">Personal Portfolio</span>
+              </div>
+
+              <p class="project-description">
+                A responsive personal portfolio showcasing my introduction, skills,
+                projects and contact information.
+              </p>
+
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <!-- Portfolio GitHub repository is not published yet -->
+                <a
+                  href="#"
+                  class="btn btn-outline btn-sm"
+                  data-placeholder-link="Portfolio GitHub repository"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <!-- Scrolls smoothly to top of this live portfolio or replace with deployed URL -->
+                <a href="#home" class="btn btn-primary btn-sm">
+                  <span>Live Preview</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M7 17L17 7M9 7h8v8"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SECTION ==================== -->
+    <section class="resume section" id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Curriculum Vitae</span>
+          <h2 id="resume-heading" class="section-title">My Resume</h2>
+          <p class="section-lead">
+            A clear snapshot of my education, foundational frontend skills, and personal
+            projects.
+          </p>
+        </div>
+
+        <div class="resume-layout">
+          <!-- Resume Preview Card -->
+          <article class="resume-sheet card reveal">
+            <div class="resume-sheet-header">
+              <div>
+                <h3 class="resume-person">Prapti Jambhulkar</h3>
+                <p class="resume-role">
+                  Frontend Developer · Student · Lifelong Learner
+                </p>
+              </div>
+              <span class="resume-status-badge" id="resume-file-badge">
+                Unavailable
+              </span>
+            </div>
+
+            <div class="resume-contact-strip">
+              <span>Nagpur, Maharashtra, India</span>
+              <span aria-hidden="true">·</span>
+              <a href="https://github.com/Prapti-Jambhulkar" target="_blank" rel="noopener noreferrer">github.com/Prapti-Jambhulkar</a>
+            </div>
+
+            <div class="resume-columns">
+              <div class="resume-block">
+                <h4 class="resume-block-title">Education</h4>
+                <p class="resume-item-title">Bachelor of Technology (B.Tech) in Computer Science and Engineering (CSE)</p>
+                <p class="resume-item-sub">
+                  Anjuman College of Engineering · Expected 2027
+                </p>
+              </div>
+
+              <div class="resume-block">
+                <h4 class="resume-block-title">Technical Skills</h4>
+                <p class="resume-item-desc">
+                  <strong>Frontend:</strong> HTML5, CSS3, JavaScript, Responsive Web Design
+                </p>
+                <p class="resume-item-desc">
+                  <strong>Tools:</strong> Git, GitHub
+                </p>
+              </div>
+
+              <div class="resume-block resume-block--full">
+                <h4 class="resume-block-title">Projects Highlighted</h4>
+                <ul class="resume-project-list">
+                  <li>
+                    <strong>Calculator</strong> — Responsive arithmetic &amp; scientific
+                    calculator with keyboard support, history, and theme switching.
+                  </li>
+                  <li>
+                    <strong>ÉLORA — A Visual Gallery</strong> — Aesthetic photography gallery
+                    with category filters, masonry layout, and lightbox.
+                  </li>
+                  <li>
+                    <strong>Portfolio Website</strong> — Personal developer portfolio built
+                    with semantic HTML5, CSS3, and Vanilla JavaScript.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Download Panel -->
+          <aside class="resume-sidebar card reveal" data-delay="100">
+            <h3>Resume File</h3>
+            <p class="resume-sidebar-copy">
+              A downloadable PDF resume is not currently available. A summary of my
+              education, skills, and featured projects is shown here.
+            </p>
+
+            <!-- Download Resume Button (checks/handles resume.pdf state via script.js) -->
+            <a
+              href="resume.pdf"
+              download="resume.pdf"
+              class="btn btn-primary btn-full"
+              id="resume-download-btn"
+              data-resume-placeholder="true"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span id="resume-btn-label">Resume Unavailable</span>
+            </a>
+
+            <div class="resume-feedback" id="resume-feedback" role="status" aria-live="polite"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Let's Connect</h2>
+          <p class="section-lead">
+            Have a question, feedback on my projects, or an opportunity to collaborate? Feel
+            free to reach out using the form or contact details below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info card reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-info-intro">
+              Find my location and GitHub profile below, or send a message using the
+              contact form.
+            </p>
+
+            <ul class="contact-details-list">
+              <li>
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Nagpur, Maharashtra, India</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Status</span>
+                  <span class="detail-value">Student · Open to Learning &amp; Projects</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <span class="detail-label">Social Profiles</span>
+              <div class="social-pill-row">
+                <a
+                  href="https://github.com/Prapti-Jambhulkar"
+                  class="social-pill"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >GitHub</a>
+              </div>
+            </div>
+
+            <div class="contact-honest-note">
+              <strong>Note:</strong> Direct email delivery is not configured on this static
+              portfolio yet because no public email address is listed. You can explore my
+              work on GitHub in the meantime.
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap card reveal" data-delay="100">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">
+                    Name <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                    aria-describedby="error-name"
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">
+                    Email <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="error-email"
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">
+                  Subject <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="What would you like to discuss?"
+                  required
+                  aria-describedby="error-subject"
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">
+                  Message <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                  aria-describedby="error-message"
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+
+              <!-- Form Status Banner -->
+              <div
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="brand-monogram" aria-hidden="true">PJ</span>
+          <span class="brand-text">
+            <span class="brand-name">Prapti Jambhulkar</span>
+            <span class="brand-sub">Personal Developer Portfolio</span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Thoughtfully crafted with clean HTML5, CSS3, and Vanilla JavaScript.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-actions-col">
+        <div class="social-icon-group" aria-label="Footer Social Links">
+          <a
+            href="https://github.com/Prapti-Jambhulkar"
+            class="social-icon-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+            title="GitHub — Prapti-Jambhulkar"
+          >
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="btn btn-outline btn-sm back-to-top-btn" id="back-to-top-footer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 19V5m0 0l-6 6m6-6l6 6"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Back to Top</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Prapti Jambhulkar. All rights reserved.</p>
+      <p class="footer-credit">CodeAlpha_Portfolio · Personal Developer Portfolio</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button (appears after scrolling) -->
+  <button
+    type="button"
+    class="floating-top-btn"
+    id="floating-top-btn"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M12 19V5m0 0l-6 6m6-6l6 6"
+        stroke="currentColor"
+        stroke-width="1.9"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  </button>
+
+  <!-- Subtle Link Status Toast Notification -->
+  <div class="toast" id="site-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
